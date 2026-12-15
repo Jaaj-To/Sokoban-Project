@@ -1,0 +1,72 @@
+# =====================================================================
+#  Godot 4 (.NET / C#)
+# =====================================================================
+
+# Cache de l'éditeur : imports, cache shaders, UID, build C#
+# (.godot/mono/temp/bin et obj), identifiants d'export...
+.godot/
+
+# Modèle de compilation Android (réinstallable depuis l'éditeur)
+/android/
+
+# Dossiers de sortie des exports (à adapter selon tes presets)
+/export/
+/exports/
+/build/
+/builds/
+
+# Traductions générées automatiquement depuis les fichiers CSV
+*.translation
+
+# Fichiers temporaires et rapports de crash
+*.tmp
+mono_crash.*.json
+
+# Restes de Godot 3, au cas où
+.import/
+.mono/
+
+# =====================================================================
+#  .NET / C#
+# =====================================================================
+# Godot compile normalement dans .godot/, mais Rider ou VS peuvent
+# créer bin/ et obj/ à côté du .csproj selon la configuration.
+[Bb]in/
+[Oo]bj/
+
+# =====================================================================
+#  JetBrains Rider
+# =====================================================================
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# =====================================================================
+#  Visual Studio Community
+# =====================================================================
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# ReSharper (si installé dans VS)
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# =====================================================================
+#  Système
+# =====================================================================
+# Windows
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# Fichiers de fusion git
+*.orig
