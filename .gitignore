@@ -1,72 +1,130 @@
-# =====================================================================
-#  Godot 4 (.NET / C#)
-# =====================================================================
+# =============================================================
+#  Unity
+# =============================================================
 
-# Cache de l'éditeur : imports, cache shaders, UID, build C#
-# (.godot/mono/temp/bin et obj), identifiants d'export...
-.godot/
+# Dossiers générés par Unity (régénérés à l'ouverture du projet)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
 
-# Modèle de compilation Android (réinstallable depuis l'éditeur)
-/android/
+# Asset Store tools
+/[Aa]ssets/AssetStoreTools*
 
-# Dossiers de sortie des exports (à adapter selon tes presets)
-/export/
-/exports/
-/build/
-/builds/
+# Plugins Visual Studio Code / autres générés automatiquement
+/[Aa]ssets/Plugins/Editor/JetBrains*
 
-# Traductions générées automatiquement depuis les fichiers CSV
-*.translation
+# Gradle (builds Android)
+.gradle/
 
-# Fichiers temporaires et rapports de crash
+# Fichiers de solution / projet générés par Unity
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
 *.tmp
-mono_crash.*.json
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
 
-# Restes de Godot 3, au cas où
-.import/
-.mono/
+# Méta des fichiers ignorés (évite les .meta orphelins)
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
 
-# =====================================================================
-#  .NET / C#
-# =====================================================================
-# Godot compile normalement dans .godot/, mais Rider ou VS peuvent
-# créer bin/ et obj/ à côté du .csproj selon la configuration.
+# Crash reports Unity
+sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+!/[Aa]ssets/**/*.exe
+
+# Crashlytics
+crashlytics-build.properties
+
+# Addressables (contenu buildé)
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Burst
+/[Ll]ibrary/[Bb]urstCache/
+*_BurstDebugInformation_DoNotShip/
+
+# =============================================================
+#  Visual Studio (Community 2026)
+# =============================================================
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
 [Bb]in/
-[Oo]bj/
+*.VC.opendb
+*.ipch
+*.aps
+*.ncb
+*.sdf
+*.cachefile
+*.lock.json
+*.nupkg
+packages/
+*.binlog
+.vsconfig.user
 
-# =====================================================================
+# =============================================================
 #  JetBrains Rider
-# =====================================================================
+# =============================================================
 .idea/
 *.sln.iml
 *.DotSettings.user
+.idea_modules/
 
-# =====================================================================
-#  Visual Studio Community
-# =====================================================================
-.vs/
-*.user
-*.rsuser
-*.suo
-*.userosscache
-*.sln.docstates
-*.userprefs
+# =============================================================
+#  VS Code (au cas où)
+# =============================================================
+.vscode/
 
-# ReSharper (si installé dans VS)
-_ReSharper*/
-*.[Rr]e[Ss]harper
-
-# =====================================================================
-#  Système
-# =====================================================================
+# =============================================================
+#  Système d'exploitation
+# =============================================================
 # Windows
 Thumbs.db
+Thumbs.db:encryptable
 ehthumbs.db
-[Dd]esktop.ini
+ehthumbs_vista.db
+Desktop.ini
 $RECYCLE.BIN/
+*.lnk
 
 # macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
 
-# Fichiers de fusion git
-*.orig
+# =============================================================
+#  Divers
+# =============================================================
+*.log
+*.bak
+*.swp
+*~
